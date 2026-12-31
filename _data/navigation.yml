@@ -1,22 +1,18 @@
-# main links links
 main:
-  - title: "About Me"
+  - title: "About"
     url: "/#about-me"
 
-  - title: "News"
-    url: "/#-news"
+  - title: "Research"
+    url: "/#research-interests"
 
-  - title: "Publications"
-    url: "/#-publications"
+  - title: "Projects"
+    url: "/#research-projects"
 
-  - title: "Honors and Awards"
-    url: "/#-honors-and-awards"
+  - title: "Engineering"
+    url: "/#engineering-projects"
 
-  - title: "Educations"
-    url: "/#-educations"
+  - title: "Education"
+    url: "/#education"
 
-  - title: "Invited Talks"
-    url: "/#-invited-talks"
-
-  - title: "Internships"
-    url: "/#-internships"
+  - title: "CV"
+    url: "/#curriculum-vitae"
