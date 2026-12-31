@@ -59,6 +59,8 @@ Ho Chi Minh City University of Technology (HCMUT)
 
 # Curriculum Vitae
 
+[Download my CV (PDF)](/files/CV.pdf)
+
 # Contact
 
 [GitHub](https://github.com/Thai1928)
