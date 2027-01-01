@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#224b8d"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <linearGradient id="fgmGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="65%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <radialGradient id="fgmRad" cx="50%" cy="50%" r="50%">
+      <stop offset="35%" stop-color="#dc2626"/>
+      <stop offset="60%" stop-color="#f59e0b"/>
+      <stop offset="82%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <linearGradient id="heatLR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="78%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="heatBT" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="40%" stop-color="#f97316"/>
+      <stop offset="72%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="boneDensity" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="45%" stop-color="#475569"/>
+      <stop offset="75%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="stressGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="35%" stop-color="#22c55e"/>
+      <stop offset="70%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <radialGradient id="crackTip" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#f97316" stop-opacity="0.8"/>
+      <stop offset="62%" stop-color="#facc15" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.08"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .title { font-size: 13px; font-weight: 700; fill: #0f2942; }
+    .sub { font-size: 10.5px; font-weight: 600; fill: #334155; }
+    .lbl { font-size: 9.5px; font-weight: 500; fill: #334155; }
+    .tiny { font-size: 8.5px; font-weight: 500; fill: #64748b; }
+    .box-b { fill: #eef4fc; stroke: #93b4e0; stroke-width: 1.2; rx: 6; }
+    .box-g { fill: #e8f5ee; stroke: #86c7a5; stroke-width: 1.2; rx: 6; }
+    .box-a { fill: #fff6e6; stroke: #f2be6b; stroke-width: 1.2; rx: 6; }
+    .box-r { fill: #fef2f2; stroke: #f5a3a3; stroke-width: 1.2; rx: 6; }
+    .box-s { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.1; rx: 6; }
+  </style>
+  <rect width="640" height="400" fill="#ffffff"/>
+
+  <text x="618" y="34" text-anchor="end" class="tiny">HCMUT Project SVOISP-2023-KHUD-86 · Principal Investigator</text>
+
+  <!-- Left: Thermal Contour Simulation Strip -->
+  <rect x="24" y="54" width="290" height="320" class="box-s"/>
+  <text x="169" y="76" text-anchor="middle" class="sub">Automotive Hood Thermal Simulation</text>
+
+  <!-- Simulated contour plate -->
+  <rect x="46" y="96" width="246" height="164" rx="5" fill="url(#heatBT)" stroke="#0f2942" stroke-width="1.8"/>
+  <!-- Layer boundary dashed lines -->
+  <line x1="46" y1="146" x2="292" y2="146" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <line x1="46" y1="210" x2="292" y2="210" stroke="#ffffff" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <text x="169" y="124" text-anchor="middle" class="sub" fill="#ffffff">Outer Hood Layer (Cooler)</text>
+  <text x="169" y="182" text-anchor="middle" class="sub" fill="#0f2942">Insulating Core Layer</text>
+  <text x="169" y="238" text-anchor="middle" class="sub" fill="#ffffff">Engine-Side Layer (Hotter)</text>
+
+  <!-- Scale bar -->
+  <rect x="54" y="280" width="230" height="10" rx="3" fill="url(#heatLR)"/>
+  <text x="54" y="304" class="tiny">T_engine (High)</text>
+  <text x="284" y="304" text-anchor="end" class="tiny">T_ambient (Low)</text>
+  <text x="169" y="334" text-anchor="middle" class="lbl">Steady &amp; Transient Heat Analysis</text>
+  <text x="169" y="352" text-anchor="middle" class="tiny">Multilayer composite hood design</text>
+
+  <!-- Right: Project Outcomes & Workflow -->
+  <rect x="334" y="54" width="282" height="320" class="box-s"/>
+  <text x="475" y="78" text-anchor="middle" class="title">Research Scope &amp; Deliverables</text>
+
+  <rect x="354" y="96" width="242" height="58" class="box-b"/>
+  <text x="475" y="117" text-anchor="middle" class="sub" fill="#1e3a8a">Material Stack Modeling</text>
+  <text x="475" y="135" text-anchor="middle" class="tiny">Replace single-metal car hood panels</text>
+  <text x="475" y="147" text-anchor="middle" class="tiny">with tailored multilayered composites</text>
+
+  <rect x="354" y="168" width="242" height="58" class="box-a"/>
+  <text x="475" y="189" text-anchor="middle" class="sub" fill="#92400e">Thermal-Field Simulation</text>
+  <text x="475" y="207" text-anchor="middle" class="tiny">Evaluate temperature gradients &amp; transient</text>
+  <text x="475" y="219" text-anchor="middle" class="tiny">response under automotive engine loads</text>
+
+  <rect x="354" y="240" width="242" height="114" class="box-g"/>
+  <text x="475" y="263" text-anchor="middle" class="sub" fill="#0f5132">Published Outputs (2 Papers)</text>
+  <text x="368" y="286" class="tiny" fill="#0f2942">1. IMECH45 National Mechanics Conf. (2024)</text>
+  <text x="368" y="305" class="tiny" fill="#0f2942">2. 14th OISP Science &amp; Tech Symposium (2024)</text>
+  <text x="475" y="336" text-anchor="middle" class="tiny" fill="#0f5132" font-weight="700">Role: Principal Investigator (Chủ nhiệm)</text>
+</svg>

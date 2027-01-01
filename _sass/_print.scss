@@ -168,10 +168,32 @@
 
   .cv-entry,
   .pub-item,
+  .paper-box,
   .cv-table {
     page-break-inside: avoid;
     break-inside: avoid;
     box-shadow: none !important;
+  }
+
+  .paper-box {
+    flex-direction: row !important;
+    padding: 8pt 0 !important;
+    gap: 12pt !important;
+  }
+
+  .paper-box-image {
+    width: 34% !important;
+    min-width: 0 !important;
+
+    img {
+      box-shadow: none !important;
+      border: 0.6pt solid #cbd5e1 !important;
+    }
+  }
+
+  .badge {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 
   .cv-entry {

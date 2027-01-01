@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#334155"/>
+    </marker>
+    <marker id="arr-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#224b8d"/>
+    </marker>
+    <marker id="arr-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-teal" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0f766e"/>
+    </marker>
+    <linearGradient id="fgmGrad" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="35%" stop-color="#38bdf8"/>
+      <stop offset="65%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <radialGradient id="fgmRad" cx="50%" cy="50%" r="50%">
+      <stop offset="35%" stop-color="#dc2626"/>
+      <stop offset="60%" stop-color="#f59e0b"/>
+      <stop offset="82%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <linearGradient id="heatLR" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="45%" stop-color="#f59e0b"/>
+      <stop offset="78%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="heatBT" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0%" stop-color="#dc2626"/>
+      <stop offset="40%" stop-color="#f97316"/>
+      <stop offset="72%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="boneDensity" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="45%" stop-color="#475569"/>
+      <stop offset="75%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="stressGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1d4ed8"/>
+      <stop offset="35%" stop-color="#22c55e"/>
+      <stop offset="70%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <radialGradient id="crackTip" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dc2626" stop-opacity="0.95"/>
+      <stop offset="30%" stop-color="#f97316" stop-opacity="0.8"/>
+      <stop offset="62%" stop-color="#facc15" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.08"/>
+    </radialGradient>
+  </defs>
+  <style>
+    text { font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+    .title { font-size: 13px; font-weight: 700; fill: #0f2942; }
+    .sub { font-size: 10.5px; font-weight: 600; fill: #334155; }
+    .lbl { font-size: 9.5px; font-weight: 500; fill: #334155; }
+    .tiny { font-size: 8.5px; font-weight: 500; fill: #64748b; }
+    .box-b { fill: #eef4fc; stroke: #93b4e0; stroke-width: 1.2; rx: 6; }
+    .box-g { fill: #e8f5ee; stroke: #86c7a5; stroke-width: 1.2; rx: 6; }
+    .box-a { fill: #fff6e6; stroke: #f2be6b; stroke-width: 1.2; rx: 6; }
+    .box-r { fill: #fef2f2; stroke: #f5a3a3; stroke-width: 1.2; rx: 6; }
+    .box-s { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.1; rx: 6; }
+  </style>
+  <rect width="640" height="400" fill="#ffffff"/>
+
+  <text x="618" y="34" text-anchor="end" class="tiny">ANSYS Fluent CFD · ASHRAE 55 Thermal Comfort</text>
+
+  <!-- Left: Enclosed Room CFD Chamber -->
+  <rect x="24" y="54" width="350" height="320" class="box-s"/>
+  <text x="199" y="75" text-anchor="middle" class="sub">Enclosed Space CFD Domain (k–ω SST)</text>
+
+  <!-- Chamber box -->
+  <rect x="52" y="96" width="290" height="200" fill="#f8fafc" stroke="#1e293b" stroke-width="2"/>
+  <!-- Inlet opening left -->
+  <rect x="46" y="138" width="10" height="44" fill="#38bdf8" stroke="#0284c7" stroke-width="1.2"/>
+  <line x1="30" y1="150" x2="54" y2="150" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <line x1="30" y1="170" x2="54" y2="170" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <text x="34" y="132" class="tiny" fill="#0284c7" font-weight="700">Inlet</text>
+  <text x="29" y="196" class="tiny">0.2 m/s</text>
+
+  <!-- Twin exhausts right -->
+  <rect x="338" y="114" width="10" height="22" fill="#f97316" stroke="#c2410c" stroke-width="1.2"/>
+  <rect x="338" y="254" width="10" height="22" fill="#f97316" stroke="#c2410c" stroke-width="1.2"/>
+  <line x1="348" y1="125" x2="366" y2="125" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+  <line x1="348" y1="265" x2="366" y2="265" stroke="#dc2626" stroke-width="1.8" marker-end="url(#arr-red)"/>
+
+  <!-- Airflow & temperature streamlines -->
+  <path d="M 60 150 C 125 148, 155 122, 212 126 C 266 130, 294 126, 336 125" fill="none" stroke="#0ea5e9" stroke-width="2" marker-end="url(#arr-blue)"/>
+  <path d="M 60 162 C 120 166, 152 178, 198 164 C 248 150, 286 186, 334 260" fill="none" stroke="#f59e0b" stroke-width="2" marker-end="url(#arr-red)"/>
+  <path d="M 60 174 C 110 218, 146 254, 218 258 C 268 260, 300 264, 334 266" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-dasharray="5,3"/>
+
+  <!-- Thermal Manikin Silhouette (seated) -->
+  <g transform="translate(178, 148)">
+    <!-- Thermal plume glow -->
+    <ellipse cx="14" cy="48" rx="34" ry="52" fill="#f97316" opacity="0.14"/>
+    <!-- Head -->
+    <circle cx="14" cy="14" r="11" fill="#fb923c" stroke="#9a3412" stroke-width="1.4"/>
+    <!-- Torso -->
+    <rect x="3" y="28" width="22" height="44" rx="8" fill="#f97316" stroke="#9a3412" stroke-width="1.4"/>
+    <!-- Thigh + Legs -->
+    <path d="M 10 70 L 42 72 L 44 106 L 34 106 L 32 82 L 8 82 Z" fill="#fdba74" stroke="#9a3412" stroke-width="1.3"/>
+    <!-- Chair outline -->
+    <line x1="-2" y1="34" x2="-2" y2="112" stroke="#64748b" stroke-width="2"/>
+    <line x1="-2" y1="84" x2="36" y2="84" stroke="#64748b" stroke-width="2"/>
+  </g>
+  <text x="196" y="286" text-anchor="middle" class="tiny" fill="#9a3412" font-weight="700">Thermal Manikin (Total Heat Load 76 W)</text>
+
+  <!-- Velocity/Temp legend -->
+  <rect x="64" y="316" width="268" height="10" rx="3" fill="url(#heatLR)"/>
+  <text x="64" y="340" class="tiny">High Temp / Plume</text>
+  <text x="332" y="340" text-anchor="end" class="tiny">Cool Supply Air</text>
+  <text x="199" y="358" text-anchor="middle" class="tiny">379,777 volume mesh cells · Boundary-layer inflation</text>
+
+  <!-- Right Panel: PMV / PPD Pipeline -->
+  <rect x="394" y="54" width="222" height="320" class="box-s"/>
+  <text x="505" y="76" text-anchor="middle" class="title">Thermal Comfort Evaluation</text>
+
+  <rect x="412" y="94" width="186" height="62" class="box-b"/>
+  <text x="505" y="114" text-anchor="middle" class="sub" fill="#1e3a8a">CFD Field Outputs</text>
+  <text x="505" y="131" text-anchor="middle" class="tiny">Air Velocity (v) &amp; Temp (T_a)</text>
+  <text x="505" y="144" text-anchor="middle" class="tiny">Mean Radiant Temp (T_r)</text>
+
+  <line x1="505" y1="156" x2="505" y2="178" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <rect x="412" y="184" width="186" height="60" class="box-a"/>
+  <text x="505" y="204" text-anchor="middle" class="sub">Human Parameters</text>
+  <text x="505" y="220" text-anchor="middle" class="tiny">Clothing Insulation (clo)</text>
+  <text x="505" y="233" text-anchor="middle" class="tiny">Metabolic Rate (met) · RH</text>
+
+  <line x1="505" y1="244" x2="505" y2="266" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <rect x="412" y="272" width="186" height="84" class="box-g"/>
+  <text x="505" y="294" text-anchor="middle" class="sub" fill="#0f5132">ASHRAE 55 Indices</text>
+  <text x="505" y="313" text-anchor="middle" class="lbl" font-weight="700">PMV (-3 to +3) &amp; PPD (%)</text>
+  <!-- Mini 7-point comfort scale -->
+  <rect x="428" y="324" width="154" height="10" rx="4" fill="url(#stressGrad)"/>
+  <text x="428" y="346" class="tiny">-3 Cold</text>
+  <text x="505" y="346" text-anchor="middle" class="tiny" fill="#0f5132" font-weight="700">0 Neutral</text>
+  <text x="582" y="346" text-anchor="end" class="tiny">+3 Hot</text>
+</svg>

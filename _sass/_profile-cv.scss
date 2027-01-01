@@ -437,6 +437,169 @@ html {
   }
 }
 
+/* ==========================================================================
+   YIZHENG WANG STYLE PAPER-BOX VISUAL SHOWCASE (Research & Publications)
+   ========================================================================== */
+
+.paper-box {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 1.2em;
+  border-bottom: 1px solid #e9eef5;
+  padding: 1.55em 0;
+
+  &:last-of-type {
+    border-bottom: 0;
+  }
+
+  @include breakpoint($medium) {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.85em;
+  }
+}
+
+.paper-box-image {
+  width: 100%;
+  flex: 0 0 auto;
+
+  > div {
+    position: relative;
+    display: block;
+    width: 100%;
+  }
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.11);
+    transition: transform 0.22s ease, box-shadow 0.22s ease;
+  }
+
+  &:hover img {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.15);
+  }
+
+  @include breakpoint($medium) {
+    width: 40%;
+    max-width: 390px;
+    min-width: 240px;
+  }
+}
+
+.badge {
+  position: absolute;
+  top: 0.55em;
+  left: -0.45em;
+  z-index: 2;
+  padding: 0.26em 0.85em;
+  color: #ffffff;
+  background-color: #00369f;
+  font-size: 0.78em;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  line-height: 1.35;
+  border-radius: 2px;
+  box-shadow: 0 2px 6px rgba(0, 54, 159, 0.28);
+}
+
+.paper-box-text {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.paper-box-title {
+  margin: 0 0 0.4em !important;
+  font-size: 1.04em !important;
+  font-weight: 700;
+  color: #0f2942;
+  line-height: 1.38;
+
+  a {
+    color: #1d4b8f;
+    text-decoration: underline;
+    text-decoration-color: rgba(29, 75, 143, 0.45);
+    text-underline-offset: 3px;
+    border-bottom: 0;
+
+    &:hover {
+      color: #0f2942;
+      text-decoration-color: #0f2942;
+      border-bottom: 0;
+    }
+  }
+}
+
+.paper-box-authors {
+  margin: 0 0 0.28em !important;
+  font-size: 0.92em !important;
+  color: #334155;
+  line-height: 1.5;
+}
+
+.paper-box-venue {
+  margin: 0 0 0.5em !important;
+  font-size: 0.89em !important;
+  color: #475569;
+  line-height: 1.45;
+}
+
+.paper-box-vn {
+  margin: 0 0 0.55em !important;
+  font-size: 0.86em !important;
+  color: #475569;
+  line-height: 1.45;
+}
+
+.paper-box-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.42em;
+  margin: 0.45em 0 0.65em;
+}
+
+.paper-pill-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+  padding: 0.22em 0.68em;
+  font-size: 0.8em;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #1e3a8a !important;
+  background-color: #ffffff;
+  border: 1px solid #cbd5e1 !important;
+  border-radius: 5px;
+  text-decoration: none !important;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+
+  &:hover {
+    background-color: #eef4fc;
+    border-color: #224b8d !important;
+    color: #0f2942 !important;
+  }
+}
+
+.paper-box-bullets {
+  margin: 0.35em 0 0 !important;
+  padding-left: 1.2em !important;
+
+  li {
+    margin-bottom: 0.25em !important;
+    font-size: 0.9em !important;
+    color: #334155;
+    line-height: 1.55;
+  }
+}
+
 /* Keep sidebar avatar nicely framed */
 .author__avatar img {
   object-fit: cover;
