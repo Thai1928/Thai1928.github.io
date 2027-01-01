@@ -7,9 +7,15 @@ author_profile: true
 
 # About Me
 
-I am **Hoang Quoc Thai** (*Hoàng Quốc Thái*), a graduate researcher (**M.Eng. in Engineering Mechanics** &amp; **B.Eng. in Computer Science**) and **Research Student** in the **Department of Engineering Mechanics**, **Faculty of Applied Science**, at **Ho Chi Minh City University of Technology (HCMUT) – Vietnam National University Ho Chi Minh City (VNU-HCM)**.
+I am **Hoang Quoc Thai** (*Hoàng Quốc Thái*), a final-year Master's student and researcher in the **Department of Engineering Mechanics**, **Faculty of Applied Science**, at **Ho Chi Minh City University of Technology (HCMUT) – Vietnam National University Ho Chi Minh City (VNU-HCM)**.
 
-My interests lie in computational mechanics, nonlinear fracture mechanics, physics-informed neural networks (PINNs / Deep Energy Methods), meshfree numerical methods, and structural engineering. I am particularly interested in developing computational methods for solving challenging problems in solid mechanics, hyperelasticity, thermoelasticity, and heat transfer.
+My research interests encompass computational mechanics, nonlinear fracture mechanics, numerical methods, and structural engineering. I am particularly interested in developing advanced computational methods, including meshfree methods, finite element methods (FEM), and physics-informed machine learning approaches, to solve challenging problems in solid mechanics, fracture mechanics, thermoelasticity, and heat transfer.
+
+I am currently seeking **fully funded Ph.D. opportunities** in computational mechanics, computational engineering, and related disciplines in Japan, South Korea, China, Taiwan, Australia, the United States, Europe, and other countries worldwide.
+
+I am eager to collaborate with researchers and join a research group where I can contribute to the development of innovative computational methodologies, advance my research expertise, and address challenging problems in engineering and applied sciences.
+
+I warmly welcome potential research collaborations, academic discussions, and Ph.D. opportunities.
 
 <div class="profile-meta-grid" data-pdf-block="meta-grid">
   <div class="profile-meta-item">
@@ -18,23 +24,23 @@ My interests lie in computational mechanics, nonlinear fracture mechanics, physi
   </div>
   <div class="profile-meta-item">
     <span class="profile-meta-label">Position</span>
-    <span class="profile-meta-value">Research Student · Master&rsquo;s Student in Engineering Mechanics</span>
+    <span class="profile-meta-value">Master Student (Học viên cao học)<br>Researcher (Nghiên cứu viên)<br>Lecturer (Giảng viên)</span>
+  </div>
+  <div class="profile-meta-item">
+    <span class="profile-meta-label">Degree</span>
+    <span class="profile-meta-value">&ndash; Bachelor of Engineering in Engineering Mechanics (2026)<br>&ndash; Master in Engineering Mechanics (Expected 2027)<br>&ndash; Bachelor of Engineering in Computer Sciences (Expected 2028)<br>&ndash; Master in Computer Sciences (Expected 2028)</span>
   </div>
   <div class="profile-meta-item">
     <span class="profile-meta-label">Affiliation</span>
-    <span class="profile-meta-value">Department of Engineering Mechanics, Faculty of Applied Science, HCMUT – VNU-HCM</span>
-  </div>
-  <div class="profile-meta-item">
-    <span class="profile-meta-label">ORCID</span>
-    <span class="profile-meta-value"><a href="https://orcid.org/0009-0002-2921-5251" target="_blank" rel="noopener noreferrer">0009-0002-2921-5251</a></span>
+    <span class="profile-meta-value">201-B4, Faculty of Applied Science (FAS), HCMUT – VNU-HCM</span>
   </div>
   <div class="profile-meta-item">
     <span class="profile-meta-label">Academic Field</span>
-    <span class="profile-meta-value">Engineering Mechanics (Cơ Kỹ Thuật) &amp; Computer Science</span>
+    <span class="profile-meta-value">Engineering Mechanics (Cơ Kỹ Thuật)<br>Computer Sciences (Khoa học máy tính)<br>Artificial Intelligence (Trí tuệ nhân tạo)</span>
   </div>
   <div class="profile-meta-item">
     <span class="profile-meta-label">Research Focus</span>
-    <span class="profile-meta-value">Computational Mechanics, Numerical Methods &amp; Physics-Informed AI</span>
+    <span class="profile-meta-value">Computational Mechanics, AI, &amp; Numerical Methods (Cơ học tính toán, Trí tuệ nhân tạo, Phương pháp số)</span>
   </div>
 </div>
 
@@ -42,21 +48,29 @@ My interests lie in computational mechanics, nonlinear fracture mechanics, physi
 
 <div class="cv-entry" data-pdf-block="entry">
   <div class="cv-entry__header">
-    <div class="cv-entry__title">Master of Engineering in Engineering Mechanics</div>
-    <span class="cv-entry__date">Sep 2026 – Present</span>
+    <div class="cv-entry__title">Master in Computer Sciences</div>
+    <span class="cv-entry__date">Expected 2028</span>
+  </div>
+  <div class="cv-entry__subtitle">Ho Chi Minh City University of Technology (HCMUT) – Vietnam National University Ho Chi Minh City (VNU-HCM)</div>
+</div>
+
+<div class="cv-entry" data-pdf-block="entry">
+  <div class="cv-entry__header">
+    <div class="cv-entry__title">Bachelor of Engineering in Computer Sciences</div>
+    <span class="cv-entry__date">Sep 2026 – Expected 2028</span>
+  </div>
+  <div class="cv-entry__subtitle">Ho Chi Minh City University of Technology (HCMUT) – Vietnam National University Ho Chi Minh City (VNU-HCM)</div>
+</div>
+
+<div class="cv-entry" data-pdf-block="entry">
+  <div class="cv-entry__header">
+    <div class="cv-entry__title">Master in Engineering Mechanics</div>
+    <span class="cv-entry__date">Sep 2026 – Expected 2027</span>
   </div>
   <div class="cv-entry__subtitle">Ho Chi Minh City University of Technology (HCMUT) – Vietnam National University Ho Chi Minh City (VNU-HCM)</div>
   <div class="cv-entry__meta">
     <span><strong>Department:</strong> Department of Engineering Mechanics, Faculty of Applied Science</span>
   </div>
-</div>
-
-<div class="cv-entry" data-pdf-block="entry">
-  <div class="cv-entry__header">
-    <div class="cv-entry__title">Bachelor of Engineering in Computer Science</div>
-    <span class="cv-entry__date">Sep 2026 – Present</span>
-  </div>
-  <div class="cv-entry__subtitle">Ho Chi Minh City University of Technology (HCMUT) – Vietnam National University Ho Chi Minh City (VNU-HCM)</div>
 </div>
 
 <div class="cv-entry" data-pdf-block="entry">
@@ -200,7 +214,7 @@ Structural analysis, computational modelling, and engineering design automation.
 <div class="profile-meta-grid profile-meta-grid--contact" data-pdf-block="meta-grid">
   <div class="profile-meta-item profile-meta-item--wide">
     <span class="profile-meta-label">Institution Address</span>
-    <span class="profile-meta-value">Department of Engineering Mechanics, Faculty of Applied Science, Ho Chi Minh City University of Technology (HCMUT) – VNU-HCM, 268 Ly Thuong Kiet St., Ward 14, Dien Hong, Ho Chi Minh City, Vietnam</span>
+    <span class="profile-meta-value">201-B4, Department of Engineering Mechanics, Faculty of Applied Science (FAS), Ho Chi Minh City University of Technology (HCMUT) – VNU-HCM, 268 Ly Thuong Kiet St., Ward 14, Dien Hong, Ho Chi Minh City, Vietnam</span>
   </div>
   <div class="profile-meta-item">
     <span class="profile-meta-label">Academic Email</span>

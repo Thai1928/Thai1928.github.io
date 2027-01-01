@@ -121,6 +121,9 @@
       if (current.nodeType === 3) {
         var raw = current.nodeValue || "";
         var normalized = raw.replace(/[\r\n\t]+/g, " ").replace(/ {2,}/g, " ");
+        if (runs.length > 0 && runs[runs.length - 1].text === "\n") {
+          normalized = normalized.replace(/^ +/, "");
+        }
         if (!normalized) return;
         if (normalized === " " && runs.length === 0) return;
 
