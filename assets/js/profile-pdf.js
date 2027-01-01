@@ -234,7 +234,7 @@
           ctx.beginPath();
           ctx.arc(size / 2, size / 2, size / 2 - 4, 0, Math.PI * 2);
           ctx.closePath();
-          ctx.fillStyle = "#f1f5f9";
+          ctx.fillStyle = "#f2f4f8";
           ctx.fill();
           ctx.clip();
 
@@ -245,7 +245,7 @@
           ctx.beginPath();
           ctx.arc(size / 2, size / 2, size / 2 - 4, 0, Math.PI * 2);
           ctx.lineWidth = 4;
-          ctx.strokeStyle = "#cbd5e1";
+          ctx.strokeStyle = "#b8c2cc";
           ctx.stroke();
 
           resolve(canvas.toDataURL("image/png"));
@@ -1011,42 +1011,42 @@
 
     if (actionsEl) {
       var actionRuns = [];
-      var pillLinks = actionsEl.querySelectorAll("a.paper-pill-btn");
-      for (var a = 0; a < pillLinks.length; a++) {
-        var linkText = cleanText(pillLinks[a].textContent);
-        var href = pillLinks[a].href || pillLinks[a].getAttribute("href");
-        if (!linkText || !href) continue;
-        if (actionRuns.length > 0) {
-          actionRuns.push({ text: "   •   ", color: COLORS.border });
+      var actionChildren = actionsEl.children;
+      for (var c = 0; c < actionChildren.length; c++) {
+        var child = actionChildren[c];
+        if (child.tagName === "A" && child.classList.contains("paper-pill-btn")) {
+          var linkText = cleanText(child.textContent);
+          var href = child.href || child.getAttribute("href");
+          if (!linkText || !href) continue;
+          if (actionRuns.length > 0) {
+            actionRuns.push({ text: "   •   ", color: COLORS.border });
+          }
+          actionRuns.push({
+            text: linkText,
+            link: href,
+            fontSize: 8.2,
+            bold: true,
+            color: COLORS.accent,
+            decoration: "underline"
+          });
+        } else if (child.classList.contains("cv-badge")) {
+          var bText = cleanText(child.textContent);
+          if (!bText || bText === rightDate) continue;
+          if (actionRuns.length > 0) {
+            actionRuns.push({ text: "   •   ", color: COLORS.border });
+          }
+          var run = { text: bText, fontSize: 8.1 };
+          if (child.classList.contains("cv-badge--accent")) {
+            run.bold = true;
+            run.color = COLORS.emerald;
+          } else if (child.classList.contains("cv-badge--primary")) {
+            run.bold = true;
+            run.color = COLORS.accent;
+          } else {
+            run.color = COLORS.muted;
+          }
+          actionRuns.push(run);
         }
-        actionRuns.push({
-          text: linkText,
-          link: href,
-          fontSize: 8.2,
-          bold: true,
-          color: COLORS.accent,
-          decoration: "underline"
-        });
-      }
-      var badges = actionsEl.querySelectorAll(".cv-badge");
-      for (var i = 0; i < badges.length; i++) {
-        var badge = badges[i];
-        var bText = cleanText(badge.textContent);
-        if (!bText || bText === rightDate) continue;
-        if (actionRuns.length > 0) {
-          actionRuns.push({ text: "   •   ", color: COLORS.border });
-        }
-        var run = { text: bText, fontSize: 8.1 };
-        if (badge.classList.contains("cv-badge--accent")) {
-          run.bold = true;
-          run.color = COLORS.emerald;
-        } else if (badge.classList.contains("cv-badge--primary")) {
-          run.bold = true;
-          run.color = COLORS.accent;
-        } else {
-          run.color = COLORS.muted;
-        }
-        actionRuns.push(run);
       }
       if (actionRuns.length) {
         stack.push({
@@ -1153,13 +1153,17 @@
       } else if (tag === "P") {
         var pRuns = extractInlineRuns(el);
         if (pRuns.length) {
-          content.push({
+          var pNode = {
             text: pRuns,
             fontSize: 9.2,
             color: COLORS.text,
             lineHeight: 1.45,
             margin: [0, 0, 0, 5]
-          });
+          };
+          if (el.classList.contains("orcid-sync-bar")) {
+            pNode.keepWithNext = true;
+          }
+          content.push(pNode);
         }
       } else if (tag === "UL") {
         var ulNode = buildGenericList(el, false);
@@ -1183,13 +1187,13 @@
       processElement(topChildren[i]);
     }
 
-    // Bind consecutive headings with their immediately following item so no heading is ever orphaned
+    // Bind consecutive headings (and lead notes) with their immediately following item so no heading is ever orphaned
     var grouped = [];
     var idx = 0;
     while (idx < content.length) {
-      if (content[idx] && content[idx].headlineLevel) {
+      if (content[idx] && (content[idx].headlineLevel || content[idx].keepWithNext)) {
         var pack = [];
-        while (idx < content.length && content[idx] && content[idx].headlineLevel) {
+        while (idx < content.length && content[idx] && (content[idx].headlineLevel || content[idx].keepWithNext)) {
           pack.push(content[idx]);
           idx++;
         }

@@ -1,0 +1,66 @@
+# Funded & Institutional Research Projects synced from ORCID (0009-0002-2921-5251)
+# Displays only: Time, Role, Code (grant number), and Institution.
+
+funded:
+  - title: "Develop a meshfree method combined with physics-informed neural networks for analysis of hyperelastic material models"
+    time: "2026 – 2027"
+    role: "Member"
+    role_style: "primary"
+    code: "C2026-20-02"
+    institution: "VNU-HCM (ĐHQG-HCM)"
+
+  - title: "Development of thermal insulation material from natural fibrous resources or agricultural wastes for sustainable building applications"
+    vn_title: "Phát triển vật liệu cách nhiệt từ nguồn nguyên liệu sợi tự nhiên hoặc phụ phẩm nông nghiệp ứng dụng cho xây dựng bền vững"
+    time: "Feb 2025 – Feb 2027"
+    role: "Member"
+    role_style: "primary"
+    code: "C2025-20-05"
+    institution: "VNU-HCM (ĐHQG-HCM)"
+
+  - title: "Utilizing computational fluid dynamics (CFD) for simulating airflow and heat distribution to enhance thermal comfort in enclosed space"
+    vn_title: "Sử dụng phương pháp động lực học chất lỏng tính toán (CFD) mô phỏng phân bố không khí và nhiệt độ nhằm nâng cao sự thoải mái về nhiệt trong không gian kín"
+    time: "Jun 2024 – Dec 2024"
+    role: "Key Member"
+    role_style: "primary"
+    code: "SVOISP-2024-KHUD-42"
+    institution: "VNU-HCM (ĐHQG-HCM)"
+
+  - title: "Simulation of heat transfer in multilayered materials for car hood application"
+    vn_title: "Mô phỏng quá trình truyền nhiệt trong vật liệu nhiều lớp ứng dụng cho xe hơi"
+    time: "Jan 2024 – Jun 2024"
+    role: "Principal Investigator"
+    role_style: "accent"
+    code: "SVOISP-2023-KHUD-86"
+    institution: "VNU-HCM (ĐHQG-HCM)"
+
+# Independent Research & Open-Source Projects
+# Upload your own figure (.png, .jpg, .jpeg, .webp) to images/research/<image_key>.<ext>
+independent:
+  - image_key: "etrpim-cook-stress"
+    badge: "E-TRPIM · Open Source"
+    cover_venue: "E-TRPIM Repository"
+    cover_year: "GitHub"
+    pdf_date: "Open Source"
+    title: "E-TRPIM: Enhanced Tchebychev–Radial Point Interpolation Method"
+    url: "https://github.com/Thai1928/E-TRPIM"
+    url_label: "Source Code"
+    metrics:
+      - label: "Python"
+        style: "primary"
+      - label: "Meshfree Methods"
+        style: "default"
+    summary: "Open-source research implementation of Enhanced Tchebychev–Radial Point Interpolation (E-TRPIM), benchmarked against FEM, RPIM, and standard TRPIM on Cook's membrane stress fields and energy-loss convergence."
+
+  - image_key: "proj-nonlinear-fracture"
+    badge: "Fracture Mechanics"
+    cover_venue: "Nonlinear Fracture Mechanics"
+    cover_year: "Research"
+    pdf_date: "Ongoing Research"
+    title: "Nonlinear Fracture Mechanics"
+    url: ""
+    metrics:
+      - label: "Computational Solid Mechanics"
+        style: "primary"
+      - label: "FEM & Meshfree"
+        style: "default"
+    summary: "Numerical investigation of coupled nonlinear effects in fracture mechanics, including material, geometrical, and boundary nonlinearities."

@@ -732,6 +732,84 @@ html {
   }
 }
 
+.paper-box-image-link {
+  display: block;
+  border-bottom: 0 !important;
+  text-decoration: none !important;
+}
+
+.paper-cover-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 0.45em;
+  width: 100%;
+  min-height: 185px;
+  padding: 2.6em 1.25em 1.25em;
+  background-color: $mit-light-gray-1;
+  border: 1px solid $mit-light-gray-2;
+  border-bottom: 3px solid $mit-dark-gray-2 !important;
+  border-radius: 4px;
+  text-decoration: none !important;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+
+  &:hover:not(.paper-cover-card--static) {
+    transform: translateY(-2px);
+    background-color: #ffffff;
+    border-color: $mit-light-silver;
+    border-bottom-color: $mit-red !important;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.11);
+
+    .paper-cover-card__cta {
+      color: $mit-red;
+    }
+  }
+}
+
+.paper-cover-card__year {
+  font-size: 0.78em;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $mit-red;
+}
+
+.paper-cover-card__venue {
+  font-size: 0.96em;
+  font-weight: 700;
+  color: $mit-black;
+  line-height: 1.35;
+}
+
+.paper-cover-card__cta {
+  margin-top: auto;
+  padding-top: 0.6em;
+  font-size: 0.8em;
+  font-weight: 600;
+  color: $mit-dark-silver;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35em;
+}
+
+.orcid-sync-bar {
+  margin: 0 0 1em !important;
+  padding: 0.65em 0.95em;
+  font-size: 0.89em !important;
+  color: $mit-dark-gray-1;
+  background-color: $mit-light-gray-1;
+  border: 1px solid $mit-light-gray-2;
+  border-left: 3px solid $mit-red;
+  border-radius: 4px;
+
+  .ai-orcid {
+    color: $mit-red;
+    margin-right: 0.3em;
+  }
+}
+
 /* Keep sidebar avatar nicely framed */
 .author__avatar img {
   object-fit: cover;

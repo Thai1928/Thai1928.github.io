@@ -194,6 +194,28 @@
     }
   }
 
+  .paper-cover-card {
+    min-height: 92pt !important;
+    padding: 20pt 10pt 9pt !important;
+    background-color: #f2f4f8 !important;
+    border-color: #dde1e6 !important;
+    box-shadow: none !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .paper-cover-card__cta {
+    display: none !important;
+  }
+
+  .orcid-sync-bar {
+    background-color: #f2f4f8 !important;
+    border-color: #dde1e6 !important;
+    border-left-color: #750014 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
   .badge {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;

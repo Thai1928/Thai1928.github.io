@@ -1,0 +1,81 @@
+{%- assign item = include.item -%}
+{%- assign matched_image = nil -%}
+{%- if item.image_key -%}
+{%- assign exts = "png,jpg,jpeg,webp,PNG,JPG,JPEG,WEBP" | split: "," -%}
+{%- for ext in exts -%}
+{%- assign candidate = "/images/research/" | append: item.image_key | append: "." | append: ext -%}
+{%- for sf in site.static_files -%}
+{%- if sf.path == candidate -%}
+{%- assign matched_image = sf.path | remove_first: "/" -%}
+{%- break -%}
+{%- endif -%}
+{%- endfor -%}
+{%- if matched_image -%}{%- break -%}{%- endif -%}
+{%- endfor -%}
+{%- endif -%}
+<div class="paper-box" data-pdf-block="paper-box" data-pdf-date="{{ item.pdf_date | default: item.badge }}">
+<div class="paper-box-image">
+<div>
+{% if item.badge %}<div class="badge">{{ item.badge }}</div>{% endif %}
+{% if matched_image %}
+{% if item.url and item.url != "" %}
+<a class="paper-box-image-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ item.title }}">
+<img src="{{ matched_image }}" alt="{{ item.title }}" width="100%">
+</a>
+{% else %}
+<img src="{{ matched_image }}" alt="{{ item.title }}" width="100%">
+{% endif %}
+{% else %}
+{% if item.url and item.url != "" %}
+<a class="paper-cover-card" href="{{ item.url }}" target="_blank" rel="noopener noreferrer" aria-label="Open {{ item.title }}">
+<span class="paper-cover-card__year">{{ item.cover_year }}</span>
+<span class="paper-cover-card__venue">{{ item.cover_venue }}</span>
+<span class="paper-cover-card__cta">Open Paper <i class="fas fa-external-link-alt" aria-hidden="true"></i></span>
+</a>
+{% else %}
+<div class="paper-cover-card paper-cover-card--static">
+<span class="paper-cover-card__year">{{ item.cover_year }}</span>
+<span class="paper-cover-card__venue">{{ item.cover_venue }}</span>
+</div>
+{% endif %}
+{% endif %}
+</div>
+</div>
+<div class="paper-box-text">
+<p class="paper-box-title">
+{% if item.url and item.url != "" %}
+<a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>
+{% else %}
+{{ item.title }}
+{% endif %}
+</p>
+{% if item.authors_html %}<p class="paper-box-authors">{{ item.authors_html }}</p>{% endif %}
+{% if item.venue_html %}<p class="paper-box-venue">{{ item.venue_html }}</p>{% endif %}
+<div class="paper-box-actions">
+{% if item.role %}
+{% if item.role == "First Author" %}
+<span class="cv-badge cv-badge--accent">Role: First Author</span>
+{% else %}
+<span class="cv-badge cv-badge--primary">Role: {{ item.role }}</span>
+{% endif %}
+{% endif %}
+{% if item.url and item.url != "" %}
+<a class="paper-pill-btn" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
+{% if item.url_label == "Source Code" %}<i class="fab fa-github" aria-hidden="true"></i>{% elsif item.url_label == "ResearchGate" %}<i class="fab fa-researchgate" aria-hidden="true"></i>{% else %}<i class="fas fa-external-link-alt" aria-hidden="true"></i>{% endif %}
+{{ item.url_label | default: "Paper" }}
+</a>
+{% endif %}
+{% if item.researchgate_url and item.researchgate_url != "" %}
+<a class="paper-pill-btn" href="{{ item.researchgate_url }}" target="_blank" rel="noopener noreferrer"><i class="fab fa-researchgate" aria-hidden="true"></i> ResearchGate</a>
+{% endif %}
+{% for m in item.metrics %}
+<span class="cv-badge{% if m.style == 'accent' %} cv-badge--accent{% elsif m.style == 'primary' %} cv-badge--primary{% endif %}">{{ m.label }}</span>
+{% endfor %}
+</div>
+{% if item.summary %}
+<ul class="paper-box-bullets">
+<li>{{ item.summary }}</li>
+</ul>
+{% endif %}
+</div>
+</div>

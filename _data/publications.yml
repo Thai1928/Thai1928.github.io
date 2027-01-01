@@ -1,0 +1,175 @@
+# Publications synced from ORCID: https://orcid.org/0009-0002-2921-5251
+# To add your own figure for any paper, upload an image (.png, .jpg, .jpeg, or .webp)
+# into images/research/ with filename matching `image_key` (e.g., images/research/pub-compstruc-2027.png).
+
+journals:
+  - image_key: "pub-compstruc-2027"
+    badge: "C&S 2027 · ISI"
+    cover_venue: "Computers & Structures"
+    cover_year: "2027"
+    pdf_date: "C&S 2027"
+    title: "A novel Finite Element-Integrated Deep Energy Method with Fractional KAN-Informed Neural Networks for 3D Hyperelasticity"
+    url: "https://doi.org/10.1016/j.compstruc.2026.108549"
+    url_label: "DOI"
+    researchgate_url: "https://www.researchgate.net/publication/404994246_A_novel_Finite_Element-Integrated_Deep_Energy_Method_with_Fractional_KAN-Informed_Neural_Networks_for_3D_Hyperelasticity"
+    authors_html: '<strong class="pub-author-self">Thai Quoc Hoang</strong>, Hoang Duy Khanh Dinh, and Nha Thanh Nguyen'
+    venue_html: '<em>Computers &amp; Structures</em>, Vol. 334, 108549, Jan 2027.'
+    role: "First Author"
+    metrics:
+      - label: "ISI"
+        style: "accent"
+      - label: "ISSN: 0045-7949"
+        style: "default"
+    summary: "Proposes the Finite Element-Integrated Fractional KAN-Informed Neural Network Deep Energy Method (FE-FKINN-DEM) using Lagrange shape functions and Gauss quadrature for 2D/3D hyperelasticity, achieving higher accuracy, faster convergence, and smoother stress predictions than DEM, KINN-DEM, FEM, and RPIM."
+
+  - image_key: "pub-eabe-2026"
+    badge: "EABE 2026 · ISI"
+    cover_venue: "Engineering Analysis with Boundary Elements"
+    cover_year: "2026"
+    pdf_date: "EABE 2026"
+    title: "An efficient enhanced Tchebychev–radial point interpolation method for bone remodeling analysis"
+    url: "https://doi.org/10.1016/j.enganabound.2026.106922"
+    url_label: "DOI"
+    researchgate_url: "https://www.researchgate.net/publication/404677037_An_efficient_enhanced_Tchebychev-radial_point_interpolation_method_for_bone_remodeling_analysis"
+    authors_html: 'Hoang Duy Khanh Dinh, <strong class="pub-author-self">Quoc Thai Hoang</strong>, Trung Nghia Tran, and Nha Thanh Nguyen'
+    venue_html: '<em>Engineering Analysis with Boundary Elements</em>, Vol. 191, 106922, Oct 2026.'
+    role: "Key Member"
+    metrics:
+      - label: "ISI"
+        style: "accent"
+      - label: "IF: 3.5"
+        style: "primary"
+      - label: "ISSN: 1873-197X"
+        style: "default"
+    summary: "Introduces a Natural Neighbor-enhanced TRPIM (NNTRPIM) with boundary-conforming support domains for anisotropic 2D proximal femur bone remodeling, eliminating checkerboard artifacts without artificial spatial filters."
+
+  - image_key: "pub-vjm-2026"
+    badge: "VJM 2026"
+    cover_venue: "Vietnam Journal of Mechanics"
+    cover_year: "2026"
+    pdf_date: "VJM 2026"
+    title: "A physics-informed neural network (PINN) for 2D crack analysis"
+    url: "https://doi.org/10.15625/0866-7136/24560"
+    url_label: "DOI"
+    authors_html: 'Truc Huynh Ho, <strong class="pub-author-self">Thai Quoc Hoang</strong>, and Thien Tich Truong'
+    venue_html: '<em>Vietnam Journal of Mechanics</em>, Nov 2026.'
+    role: "Key Member"
+    metrics:
+      - label: "ISSN: 0866-7136"
+        style: "default"
+    summary: "Applies physics-informed neural networks (PINNs) with crack-tip nodal refinement to solve 2D linear elastic fracture mechanics problems, evaluating Mode I stress intensity factors in close agreement with analytical and Abaqus LEFM solutions."
+
+  - image_key: "pub-jpcs-trpim-2026"
+    badge: "JPCS 2026"
+    cover_venue: "Journal of Physics: Conference Series"
+    cover_year: "2026"
+    pdf_date: "JPCS 2026"
+    title: "A Meshfree Tchebychev-Radial Point Interpolation Method (TRPIM) for thermo-elastic analysis in two-dimensional Functionally Graded Materials"
+    url: "https://doi.org/10.1088/1742-6596/3180/1/012043"
+    url_label: "DOI"
+    researchgate_url: "https://www.researchgate.net/publication/401584344_A_Meshfree_Tchebychev-Radial_Point_Interpolation_Method_TRPIM_for_thermo-elastic_analysis_in_two-dimensional_Functionally_Graded_Materials"
+    authors_html: '<strong class="pub-author-self">Thai Quoc Hoang</strong>, My Hien Nguyen Thi, and Nha Thanh Nguyen'
+    venue_html: '<em>Journal of Physics: Conference Series</em>, Vol. 3180(1), 012043, Mar 2026.'
+    role: "First Author"
+    metrics:
+      - label: "ISSN: 1742-6596"
+        style: "default"
+    summary: "Formulates a Chebyshev-enriched meshfree TRPIM for coupled 2D thermo-elastic analysis of FG plates and hollow FGM cylinders, outperforming conventional RPIM in convergence rate and numerical stability."
+
+  - image_key: "pub-jpcs-imls-2026"
+    badge: "JPCS 2026"
+    cover_venue: "Journal of Physics: Conference Series"
+    cover_year: "2026"
+    pdf_date: "JPCS 2026"
+    title: "An Interpolating Moving Least Squares-based meshfree approach for transient heat transfer analysis"
+    url: "https://doi.org/10.1088/1742-6596/3180/1/012035"
+    url_label: "DOI"
+    authors_html: 'Kha Vy Vu Hoang, <strong class="pub-author-self">Thai Hoang Quoc</strong>, Thanh Trung Nguyen, Hai Nhan Le, and Nha Thanh Nguyen'
+    venue_html: '<em>Journal of Physics: Conference Series</em>, Vol. 3180(1), 012035, Mar 2026.'
+    role: "Key Member"
+    metrics:
+      - label: "ISSN: 1742-6596"
+        style: "default"
+    summary: "Combines Kronecker-delta IMLS meshfree shape functions with Crank–Nicolson time integration for direct Dirichlet BC enforcement in complex transient heat conduction domains (E-shaped and notched stepped plates)."
+
+  - image_key: "pub-jpcs-battery-2026"
+    badge: "JPCS 2026"
+    cover_venue: "Journal of Physics: Conference Series"
+    cover_year: "2026"
+    pdf_date: "JPCS 2026"
+    title: "Thermal Performance of Cylindrical Lithium-ion Battery Modules: A Multi-objective CFD Investigation of Air-zone Geometries"
+    url: "https://doi.org/10.1088/1742-6596/3180/1/012055"
+    url_label: "DOI"
+    researchgate_url: "https://www.researchgate.net/publication/401584260_Thermal_Performance_of_Cylindrical_Lithium-ion_Battery_Modules_A_Multi-objective_Cfd_Investigation_of_Air-zone_Geometries"
+    authors_html: 'Ngoc Cao Thi Hong, <strong class="pub-author-self">Thai Quoc Hoang</strong>, and Thai Hien Nguyen'
+    venue_html: '<em>Journal of Physics: Conference Series</em>, Vol. 3180(1), 012055, Mar 2026.'
+    role: "Key Member"
+    metrics:
+      - label: "ISSN: 1742-6596"
+        style: "default"
+    summary: "Evaluates six air-cooling manifold geometries (Rectangular, U, Z, J, T, and X) under fixed envelope and equal mass-flow constraints, demonstrating that X-type and T-type configurations minimize peak cell temperature and thermal gradients."
+
+  - image_key: "pub-jpcs-cfd-2025"
+    badge: "JPCS 2025"
+    cover_venue: "Journal of Physics: Conference Series"
+    cover_year: "2025"
+    pdf_date: "JPCS 2025"
+    title: "Utilizing computational fluid dynamics (CFD) for simulating airflow and heat distribution to enhance thermal comfort in enclosed space"
+    url: "https://doi.org/10.1088/1742-6596/2949/1/012049"
+    url_label: "DOI"
+    researchgate_url: "https://www.researchgate.net/publication/389164651_Utilizing_computational_fluid_dynamics_CFD_for_simulating_airflow_and_heat_distribution_to_enhance_thermal_comfort_in_enclosed_space"
+    authors_html: 'Kha Vy Vu Hoang, <strong class="pub-author-self">Thai Hoang Quoc</strong>, and My Hien Nguyen Thi'
+    venue_html: '<em>Journal of Physics: Conference Series</em>, 2949(1):012049, Feb 2025.'
+    role: "Key Member"
+    metrics:
+      - label: "ISSN: 1742-6596"
+        style: "default"
+    summary: "Couples ANSYS Fluent k–ω SST airflow simulations with ASHRAE 55 PMV/PPD models to assess local thermal sensation across body segments and guide HVAC ventilation design."
+
+conferences:
+  - image_key: "pub-vssm16-2025"
+    badge: "VSSM16 · 2025"
+    cover_venue: "Solid Mechanics XVI (VSSM16)"
+    cover_year: "2025"
+    pdf_date: "VSSM16 2025"
+    title: "Finite Element Modeling of Rubber-like Materials Under Contact Conditions"
+    url: "https://www.researchgate.net/publication/401597141_Finite_Element_Modeling_of_Rubber-like_Materials_Under_Contact_Conditions"
+    url_label: "ResearchGate"
+    authors_html: 'Khang Gia Trinh, <strong class="pub-author-self">Thai Quoc Hoang</strong>, and Nha Thanh Nguyen'
+    venue_html: '<em>The National Scientific Conference on Solid Mechanics XVI (VSSM16)</em>, Nov 28–29, 2025, Thai Nguyen City, Vietnam.'
+    role: "Key Member"
+    metrics:
+      - label: "ISBN: 978-604-350-634-1"
+        style: "default"
+    summary: "Investigates nonlinear finite element contact mechanics of hyperelastic rubber-like elastomers undergoing large deformation and evolving interfacial contact pressure."
+
+  - image_key: "pub-osts14-2024"
+    badge: "OSTS14 · 2024"
+    cover_venue: "14th OISP Symposium (OSTS14)"
+    cover_year: "2024"
+    pdf_date: "Jul 2024"
+    title: "Simulation of transient heat transfer in multilayered materials for car hood application"
+    url: ""
+    authors_html: 'Vy Kha Hoang Vu, <strong class="pub-author-self">Thai Quoc Hoang</strong>, and Anh Hung Duong Le'
+    venue_html: '<em>The 14th OISP Science and Technology Symposium for Students (OSTS14)</em>, Jul 21, 2024, Ho Chi Minh City, Vietnam.'
+    role: "Key Member"
+    metrics:
+      - label: "ISBN: 978-604-479-917-9"
+        style: "default"
+    summary: "Analyzes time-dependent heat propagation and outer-surface temperature attenuation across multilayered composite automotive hood panels under engine thermal loads."
+
+  - image_key: "pub-imech45-2024"
+    badge: "IMECH45 · 2024"
+    cover_venue: "National Conference on Mechanics (IMECH45)"
+    cover_year: "2024"
+    pdf_date: "Apr 2024"
+    title: "Simulation of heat transfer in multilayered materials for car hood application"
+    url: "https://www.researchgate.net/publication/390118633_Simulation_of_heat_transfer_in_multilayered_materials_for_car_hood_application"
+    url_label: "ResearchGate"
+    authors_html: '<strong class="pub-author-self">Thai Quoc Hoang</strong>, Vy Kha Hoang Vu, and Anh Hung Duong Le'
+    venue_html: '<em>National Conference on Mechanics (Hội nghị Cơ học Toàn quốc – IMECH45)</em>, Apr 9, 2024, Hanoi, Vietnam.'
+    role: "First Author"
+    metrics:
+      - label: "ISBN: 978-604-357-277-3"
+        style: "default"
+    summary: "Evaluates through-thickness thermal resistance, temperature distribution, and thermo-mechanical stress across 3-layer automotive car hood composites using COMSOL Multiphysics."
