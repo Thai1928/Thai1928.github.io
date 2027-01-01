@@ -47,28 +47,39 @@ $type-size-8                : 0.625em;  // ~10px
 
 
 /*
-   Colors
+   Colors (MIT Official Brand Palette — brand.mit.edu/color)
    ========================================================================== */
 
-$gray                       : #7a8288;
-$dark-gray                  : mix(#000, $gray, 40%);
-$darker-gray                : mix(#000, $gray, 60%);
-$light-gray                 : mix(#fff, $gray, 50%);
-$lighter-gray               : mix(#fff, $gray, 90%);
+$mit-red                    : #750014;
+$mit-red-dark               : #59000f;
+$mit-bright-red             : #ff1423;
+$mit-black                  : #000000;
+$mit-dark-gray-2            : #212326;
+$mit-dark-gray-1            : #40464c;
+$mit-dark-silver            : #626a73;
+$mit-silver                 : #8b959e;
+$mit-light-silver           : #b8c2cc;
+$mit-light-gray-2           : #dde1e6;
+$mit-light-gray-1           : #f2f4f8;
+
+$gray                       : $mit-dark-silver;
+$dark-gray                  : $mit-dark-gray-1;
+$darker-gray                : $mit-dark-gray-2;
+$light-gray                 : $mit-light-silver;
+$lighter-gray               : $mit-light-gray-1;
 
 $body-color                 : #fff;
 $background-color           : #fff;
-$code-background-color      : #fafafa;
-$code-background-color-dark : $light-gray;
-$text-color                 : $dark-gray;
-$border-color               : $lighter-gray;
+$code-background-color      : $mit-light-gray-1;
+$code-background-color-dark : $mit-light-silver;
+$text-color                 : $mit-dark-gray-2;
+$border-color               : $mit-light-gray-2;
 
-$primary-color              : #7a8288;
-$success-color              : #62c462;
+$primary-color              : $mit-red;
+$success-color              : #004d1a;
 $warning-color              : #f89406;
-$danger-color               : #ee5f5b;
-$info-color                 : #224b8d;
-// $info-color                 : #52adc8;
+$danger-color               : $mit-bright-red;
+$info-color                 : $mit-red;
 
 /* brands */
 $behance-color              : #1769FF;
@@ -94,11 +105,11 @@ $xing-color                 : #006567;
 
 
 /* links */
-$link-color                 : $info-color;
-$link-color-hover           : mix(#000, $link-color, 25%);
-$link-color-visited         : mix(#fff, $link-color, 25%);
-$masthead-link-color        : $primary-color;
-$masthead-link-color-hover  : mix(#000, $primary-color, 25%);
+$link-color                 : $mit-red;
+$link-color-hover           : $mit-bright-red;
+$link-color-visited         : $mit-red-dark;
+$masthead-link-color        : #ffffff;
+$masthead-link-color-hover  : #ffffff;
 
 
 /*

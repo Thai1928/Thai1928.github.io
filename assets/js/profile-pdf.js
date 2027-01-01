@@ -13,17 +13,17 @@
   ];
 
   var COLORS = {
-    navyDark: "#0f2942",
-    navy: "#1e3a5f",
-    accent: "#224b8d",
-    emerald: "#0f5132",
-    text: "#1f2937",
-    textSecondary: "#334155",
-    muted: "#64748b",
-    border: "#cbd5e1",
-    borderLight: "#e2e8f0",
-    surface: "#f8fafc",
-    headerBg: "#eef3fa"
+    navyDark: "#000000",
+    navy: "#750014",
+    accent: "#750014",
+    emerald: "#212326",
+    text: "#212326",
+    textSecondary: "#40464c",
+    muted: "#626a73",
+    border: "#b8c2cc",
+    borderLight: "#dde1e6",
+    surface: "#f2f4f8",
+    headerBg: "#f2f4f8"
   };
 
   var CONTENT_WIDTH = 515; // A4 (595.28pt) - left(40) - right(40)
