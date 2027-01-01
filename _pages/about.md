@@ -9,7 +9,7 @@ author_profile: true
 
 I am **Hoang Quoc Thai** (*Hoàng Quốc Thái*), a final-year Master's student and researcher in the **Department of Engineering Mechanics**, **Faculty of Applied Science**, at **Ho Chi Minh City University of Technology (HCMUT) – Vietnam National University Ho Chi Minh City (VNU-HCM)**.
 
-My research interests encompass computational mechanics, nonlinear fracture mechanics, numerical methods, and structural engineering. I am particularly interested in developing advanced computational methods, including meshfree methods, finite element methods (FEM), and physics-informed machine learning approaches, to solve challenging problems in solid mechanics, fracture mechanics, thermoelasticity, and heat transfer.
+My research interests encompass computational mechanics, nonlinear mechanics, fracture mechanics, numerical methods, and AI. I am particularly interested in developing advanced computational methods, including meshfree methods, finite element methods (FEM), AI and physics-informed machine learning approaches, to solve challenging problems in mechanics and physics.
 
 I am currently seeking **fully funded Ph.D. opportunities** in computational mechanics, computational engineering, and related disciplines in Japan, South Korea, China, Taiwan, Australia, the United States, Europe, and other countries worldwide.
 
