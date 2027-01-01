@@ -1,18 +1,27 @@
 main:
   - title: "About"
-    url: "/#about-me"
-
-  - title: "Research"
-    url: "/#research-interests"
-
-  - title: "Projects"
-    url: "/#research-projects"
-
-  - title: "Engineering"
-    url: "/#engineering-projects"
+    url: "#about-me"
 
   - title: "Education"
-    url: "/#education"
+    url: "#education"
 
-  - title: "CV"
-    url: "/#curriculum-vitae"
+  - title: "Research"
+    url: "#research-interests"
+
+  - title: "Projects"
+    url: "#research-projects"
+
+  - title: "Publications"
+    url: "#publications"
+
+  - title: "Awards"
+    url: "#awards"
+
+  - title: "Skills"
+    url: "#skills-and-languages"
+
+  - title: "Contact"
+    url: "#contact"
+
+  - title: "Download Profile"
+    url: "#download-profile"

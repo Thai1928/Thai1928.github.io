@@ -24,8 +24,8 @@ author:
   name             : "Hoang Quoc Thai"
   avatar           : "images/profile.jpg"
   bio              : "Computational Mechanics & AI"
-  location         : "Vietnam"
-  employer         :
+  location         : "Ho Chi Minh City, Vietnam"
+  employer         : "HCMUT – VNU-HCM"
   pubmed           : 
   googlescholar    : "https://scholar.google.com/citations?user=Um6tPOYAAAAJ&hl=vi&authuser=2"
   email            : "thai.hoangmasterckt@hcmut.edu.vn"
@@ -56,14 +56,13 @@ author:
   weibo            :
   xing             :
   youtube          :
-  wikipedia        :
+  wikipedia        : 
 
 
 # Reading Files
 include:
   - .htaccess
   - _pages
-  - files
 exclude:
   - docs
   - google_scholar_crawler

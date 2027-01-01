@@ -1,10 +1,11 @@
 /* ==========================================================================
-   PRINT STYLES
+   PRINT STYLES (Clean A4 Academic Profile Printout)
    ========================================================================== */
 
-/*
-   Hide the following elements on print
-   ========================================================================== */
+@page {
+  size: A4;
+  margin: 14mm 15mm;
+}
 
 @media print {
   .masthead,
@@ -12,7 +13,176 @@
   .page__share,
   .page__related,
   .ads,
-  .page__footer {
-    display: none;
+  .page__footer,
+  .no-pdf,
+  .author__urls_sm,
+  .author__urls-wrapper button {
+    display: none !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  #main {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    animation: none !important;
+  }
+
+  /* Render sidebar as a compact top header block on printed page */
+  .sidebar {
+    float: none !important;
+    position: static !important;
+    width: 100% !important;
+    margin: 0 0 12pt !important;
+    padding: 0 0 10pt !important;
+    border-bottom: 1.5pt solid #224b8d !important;
+    opacity: 1 !important;
+  }
+
+  .profile_box {
+    display: flex !important;
+    align-items: center !important;
+    gap: 14pt !important;
+  }
+
+  .author__avatar {
+    display: block !important;
+    width: 64pt !important;
+    flex-shrink: 0 !important;
+
+    img {
+      width: 64pt !important;
+      height: 64pt !important;
+      min-width: 64pt !important;
+      max-width: 64pt !important;
+      padding: 0 !important;
+      border: 1pt solid #cbd5e1 !important;
+    }
+  }
+
+  .author__content {
+    display: block !important;
+    width: auto !important;
+    padding: 0 !important;
+  }
+
+  .author__name {
+    font-size: 16pt !important;
+    color: #0f2942 !important;
+    margin: 0 0 2pt !important;
+  }
+
+  .author__bio {
+    margin: 0 0 4pt !important;
+    font-size: 10pt !important;
+    color: #334155 !important;
+  }
+
+  .author__urls-wrapper {
+    display: block !important;
+    margin-left: auto !important;
+  }
+
+  .author__urls {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    position: static !important;
+    box-shadow: none !important;
+    border: 0 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    gap: 2pt 10pt !important;
+
+    li {
+      font-size: 8.5pt !important;
+      margin: 0 !important;
+    }
+
+    .author__tagline {
+      display: none !important;
+    }
+  }
+
+  .page {
+    float: none !important;
+    width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .page__content {
+    #about-me {
+      margin-top: 0 !important;
+      &:before {
+        display: none !important;
+      }
+    }
+
+    h1 {
+      font-size: 12.5pt !important;
+      margin-top: 12pt !important;
+      margin-bottom: 6pt !important;
+      padding-bottom: 3pt !important;
+      border-bottom: 1pt solid #cbd5e1 !important;
+      page-break-after: avoid;
+      break-after: avoid;
+
+      &:before {
+        display: none !important;
+      }
+    }
+
+    h2 {
+      font-size: 10.5pt !important;
+      margin-top: 9pt !important;
+      margin-bottom: 4pt !important;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    a {
+      color: #1e3a5f !important;
+      border-bottom: 0 !important;
+    }
+  }
+
+  .profile-meta-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    padding: 8pt 10pt !important;
+    gap: 5pt 12pt !important;
+    background-color: #f8fafc !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .cv-entry,
+  .pub-item,
+  .cv-table {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    box-shadow: none !important;
+  }
+
+  .cv-entry {
+    padding: 7pt 9pt !important;
+    margin-bottom: 7pt !important;
+  }
+
+  .cv-badge,
+  .cv-entry__date,
+  .skill-tag {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
   }
 }
